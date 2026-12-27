@@ -1,0 +1,30 @@
+Sales and Customer Analysis Dashboard
+
+Project Overview
+
+This project is an interactive Business Intelligence dashboard developed using Tableau Public to analyze sales and customer performance using a sample business dataset.
+
+Tools Used
+
+- Tableau Public
+- CSV dataset
+- GitHub
+
+Dashboard Features
+
+- Monthly Sales Trend
+- Customer-wise Sales Analysis
+- Sales by Product Category
+- Interactive Region Filter
+
+Key Insights
+
+- Total sales recorded were 32,435.
+- Technology was the highest-selling category.
+- East was the highest-performing region.
+- The dataset contained 23 unique customers.
+- Interactive filtering enables better comparison of regional sales performance.
+
+Conclusion
+
+This project demonstrates how business data can be transformed into interactive visualizations to support business decision-making.
